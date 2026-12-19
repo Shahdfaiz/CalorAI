@@ -265,4 +265,12 @@ state = AsyncValue.data(plan);
 
 state = AsyncValue.error(e, stackTrace);
 ```
+## *4. mounted Property*
+mounted is a property that indicates whether a StatefulWidget's State object is still attached to the widget tree. It helps prevent calling setState() or using the widget context after the screen has been disposed.
+``` dart
+if (!mounted) return;
 
+setState(() {
+  _analysisResult = result;
+});
+```
