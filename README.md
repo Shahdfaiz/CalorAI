@@ -55,7 +55,7 @@ CalorAI is built using the following technologies and packages:
 | **Google Fonts**            | Provides custom typography.                                                                                  |
 | **Lottie**                  | Displays animated assets in the application.                                                                 |
 
-## *Project Requirements*
+## **Project Requirements**
 ## *1. User Authentication*
 CalorAI uses Firebase Authentication to allow users to create accounts and log in securely using their email and password.
 
@@ -70,4 +70,21 @@ CalorAI allows users to complete a nutrition profile by providing their personal
 Related Files:
 lib/services/user_service.dart — Saves and retrieves user profile data from Cloud Firestore.
 lib/models/nutrition_profile_model.dart — Represents the user's nutrition profile.
-Nutrition profile screen — Allows users to enter their personal and nutrition information.
+lib/screens/nutrition_profils.dart — Allows users to enter their personal and nutrition information.
+
+## *3. AI Food Recognition & Nutrition Analysis*
+CalorAI uses Gemini AI through Firebase AI Logic to analyze food images and estimate their nutritional information. The system identifies the food, estimates its ingredients and portion weight, and provides estimated calories, protein, carbohydrates, and fat.
+
+Users can review the analysis, adjust the portion size, and confirm the meal before saving it.
+
+Related Files:
+lib/services/food_ai_service.dart — Sends food images to Gemini and processes the AI analysis result.
+lib/screens/add_meal.dart — Allows users to select food images, view analysis results, adjust portion size, and save meals.
+lib/models/meal_model.dart — Represents the saved meal and its nutritional information.
+
+## *4. Food Search & Nutrition Data Lookup*
+CalorAI allows users to search for food items and retrieve their nutritional information from an external food data source "Open Food Facts". This feature provides an alternative to image-based food analysis and helps users find food information before tracking their meals.
+
+Related Files:
+lib/screens/food_search_screen.dart — Provides the food search interface and displays search results.
+Food search service — Handles HTTP requests using Dio to retrieve food information.
