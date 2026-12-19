@@ -55,8 +55,8 @@ CalorAI is built using the following technologies and packages:
 | **Google Fonts**            | Provides custom typography.                                                                                  |
 | **Lottie**                  | Displays animated assets in the application.                                                                 |
 
-## **Project Requirements*
-## **1. User Authentication*
+## *Project Requirements*
+## *1. User Authentication*
 CalorAI uses Firebase Authentication to allow users to create accounts and log in securely using their email and password.
 
 Related Files:
@@ -64,7 +64,7 @@ lib/services/auth_service.dart
 lib/screens/login.dart
 lib/screens/signup.dart
 
-## **2. User Profile & Personalization*
+## *2. User Profile & Personalization*
 CalorAI allows users to complete a nutrition profile by providing their personal and fitness-related information. The application uses this information to personalize daily nutrition goals and generate meal plans based on the user's needs.
 
 Related Files:
