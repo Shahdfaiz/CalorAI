@@ -1,0 +1,28 @@
+android/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-automation/
+.idea/
+.vscode/
+ios/
+
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Firebase private credentials
+*service-account*.json
+*firebase-adminsdk*.json
+
+# Debug files
+*.log
+*.jks
+*.keystore
+key.properties

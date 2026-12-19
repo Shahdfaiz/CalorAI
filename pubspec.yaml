@@ -1,0 +1,46 @@
+name: calor_ai
+description: A new Flutter project.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+  flutter: ">=3.41.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  firebase_core: ^5.1.0
+  firebase_auth: ^7.0.1
+  firebase_ai: ^5.1.0
+  firebase_app_check: ^0.5.1
+  cloud_firestore: ^7.1.0
+  flutter_riverpod: ^2.6.1
+  go_router: ^14.8.1
+  dio: ^5.8.0
+  shared_preferences: ^2.5.3
+  image_picker: ^1.1.2
+  cached_network_image: ^3.4.1
+  fl_chart: ^0.70.2
+  google_fonts: ^8.2.1
+  lottie: ^3.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  config:
+    enable-swift-package-manager: false
+
+  uses-material-design: true
+  assets:
+    - assets/images/welcome.png
+    - assets/images/logo.png
+    - assets/animation/Food_not_added_yet.json
+    - assets/animation/No_plan_yet.json
+    - assets/images/carrot.png
