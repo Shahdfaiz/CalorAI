@@ -274,3 +274,23 @@ setState(() {
   _analysisResult = result;
 });
 ```
+## **How to Run the Project**
+
+To run CalorAI locally:
+
+1. Clone or download the project repository.
+2. Open the project in your preferred IDE, such as Android Studio or VS Code.
+3. Run the following command to install the dependencies:
+
+```bash
+flutter pub get
+```
+
+4. Make sure Firebase is configured for the project.
+5. Connect an emulator or physical device.
+6. Run the application:
+
+```bash
+flutter run
+```
+
