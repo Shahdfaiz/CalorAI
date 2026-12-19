@@ -202,7 +202,7 @@ factory Meal.fromJson(Map<String, dynamic> json) {
 ```
 provides a convenient way to create a Meal object from data stored in a Map, such as data retrieved from Cloud Firestore.
 
-## *3. *Serialization & Deserialization*
+## *3. Serialization & Deserialization*
 the process of converting an object into a format that can be stored or transferred, such as a Map or JSON-compatible data.
 ``` dart
 Map<String, dynamic> toJson() {
