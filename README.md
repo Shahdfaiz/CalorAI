@@ -35,3 +35,39 @@
 
 ## **Application Architecture**
 ![CalorAI Application Architecture](architecture.png)
+
+## **Technologies Used**
+
+CalorAI is built using the following technologies and packages:
+
+| Technology                  | Purpose                                                                                                      |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| **Flutter**                 | Cross-platform framework used to build the application UI.                                                   |
+| **Dart**                    | Programming language used to develop the application.                                                        |
+| **Firebase Core**           | Initializes and connects the application to Firebase.                                                        |
+| **Firebase Authentication** | Handles user registration and login.                                                                         |
+| **Cloud Firestore**         | Stores user profiles, meals, and nutrition plans.                                                            |
+| **Firebase AI Logic**       | Connects the application to Gemini AI for food image analysis, meal plan generation, and nutrition coaching. |
+| **Flutter Riverpod**        | Manages application state and connects UI screens with providers.                                            |
+| **GoRouter**                | Handles navigation between application screens.                                                              |
+| **Dio**                     | Handles HTTP requests for external nutrition lookup services.                                                |
+| **Image Picker**            | Allows users to select or capture food images.                                                               |
+| **Google Fonts**            | Provides custom typography.                                                                                  |
+| **Lottie**                  | Displays animated assets in the application.                                                                 |
+
+## **Project Requirements*
+## **1. User Authentication*
+CalorAI uses Firebase Authentication to allow users to create accounts and log in securely using their email and password.
+
+Related Files:
+lib/services/auth_service.dart
+lib/screens/login.dart
+lib/screens/signup.dart
+
+## **2. User Profile & Personalization*
+CalorAI allows users to complete a nutrition profile by providing their personal and fitness-related information. The application uses this information to personalize daily nutrition goals and generate meal plans based on the user's needs.
+
+Related Files:
+lib/services/user_service.dart — Saves and retrieves user profile data from Cloud Firestore.
+lib/models/nutrition_profile_model.dart — Represents the user's nutrition profile.
+Nutrition profile screen — Allows users to enter their personal and nutrition information.
