@@ -225,3 +225,44 @@ This method converts a Meal object into a Map that can be stored in Cloud Firest
 Deserialization is the reverse process. It converts stored data, such as a Map, back into an application object.
 They allow to save application data in Cloud Firestore and retrieve it in a structured Dart object format.
 
+## **Dart Concepts & State Management**
+## *1. StateNotifier & StateNotifierProvider*
+
+StateNotifier is a Riverpod class used to manage application state. It stores data and provides methods to update that data. StateNotifierProvider exposes the notifier and its state to other parts of the application.
+``` dart
+class MealNotifier extends StateNotifier<List<Meal>> {
+  MealNotifier() : super([]);
+}
+
+final mealProvider = StateNotifierProvider<MealNotifier, List<Meal>>((ref) {
+  return MealNotifier();
+}); 
+```
+MealNotifier manages the list of saved meals, while mealProvider makes the notifier and its state accessible throughout the application. The initial state is an empty list.
+
+## *2. Future, Async & Await*
+are Dart features used to handle asynchronous operations. Future represents a result that may become available later, async marks a function as asynchronous, and await waits for an asynchronous operation to complete before continuing execution.
+``` dart
+Future<void> loadMeals() async {
+  final user = FirebaseAuth.instance.currentUser;
+
+  if (user == null) {
+    state = [];
+    return;
+  }
+
+  state = await mealService.getMeals(user.uid);
+}
+```
+used to retrieve saved meals from the meal service. The application first checks whether a user is logged in, then waits for the meals to load before updating the state.
+
+## *3. AsyncValue*
+is a Riverpod type used to represent the different states of an asynchronous operation, including loading, successful data, and errors.
+``` dart
+state = const AsyncValue.loading();
+
+state = AsyncValue.data(plan);
+
+state = AsyncValue.error(e, stackTrace);
+```
+
