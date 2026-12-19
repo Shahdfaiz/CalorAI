@@ -34,3 +34,4 @@
 - `pubspec.yaml`: Defines dependencies, assets, and project configuration
 
 ## **Application Architecture**
+![CalorAI Application Architecture](architecture.png)
